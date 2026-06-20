@@ -7,10 +7,13 @@
 /.next/
 /out/
 
-# data (large, generated)
-/input/
-/output/
-/work/
+# data (large, generated) — keep the empty folder structure, ignore all contents
+/input/*
+!/input/.gitkeep
+/output/*
+!/output/.gitkeep
+/work/*
+!/work/.gitkeep
 
 # misc
 .DS_Store
