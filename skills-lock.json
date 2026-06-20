@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "latex": {
+      "source": "hameefy/claude-latex-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "0ce3c0d8110af085184227efdc438f1f948675af75bf842c892574dc59b3ec3b"
+    }
+  }
+}

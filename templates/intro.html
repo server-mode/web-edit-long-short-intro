@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- INTRO: nền xanh + giấy rách (mép rách chỉ ở lớp giấy, CHỮ THƯỜNG không méo) + gõ máy chữ.
+     Placeholders: {{TITLE}} {{CAPTION}} {{DUR}} (giây). -->
+<html><head><meta charset="utf-8"><style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:1024px;height:768px;overflow:hidden;font-family:"Arial","Tahoma",sans-serif;}
+  .bg{position:absolute;inset:0;background:radial-gradient(120% 80% at 25% 0%,#1b74c9 0%,#0a57aa 45%,#063b80 100%);}
+  .snow{position:absolute;border-radius:50%;background:#fff;}
+  .band{position:absolute;left:-40px;width:1104px;top:120px;height:270px;}
+  .paper{position:absolute;inset:0;background:#fbfbfb;filter:url(#torn);box-shadow:0 12px 26px rgba(0,0,0,.45);}
+  .content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 60px;}
+  .l1{color:#0a57aa;font-weight:900;font-size:46px;letter-spacing:.5px;white-space:normal;max-width:940px;text-align:center;line-height:1.1;}
+  .l2{color:#1b3c70;font-weight:800;font-size:25px;margin-top:14px;text-align:center;max-width:880px;line-height:1.25;}
+  .cur{color:#0a57aa;font-weight:400;}
+</style></head>
+<body>
+  <svg width="0" height="0"><defs>
+    <filter id="torn" x="-3%" y="-40%" width="106%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.006" numOctaves="3" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs></svg>
+  <div class="bg" id="bg"></div>
+  <div class="band">
+    <div class="paper"></div>
+    <div class="content"><div class="l1" id="l1"></div><div class="l2" id="l2"></div></div>
+  </div>
+<script>
+  (function(){const bg=document.getElementById('bg');for(let i=0;i<80;i++){const d=document.createElement('div');d.className='snow';const s=1+Math.random()*3;d.style.width=d.style.height=s+'px';d.style.left=(Math.random()*1024)+'px';d.style.top=(Math.random()*768)+'px';d.style.opacity=(0.2+Math.random()*0.7);bg.appendChild(d);} })();
+  const L1="{{TITLE}}";
+  const L2="{{CAPTION}}";
+  const band=document.querySelector('.band'),l1=document.getElementById('l1'),l2=document.getElementById('l2');
+  window.DURATION={{DUR}};
+  const D=window.DURATION;
+  function tw(s,t,t0,t1){const n=Math.max(0,Math.min(s.length,Math.round((t-t0)/(t1-t0)*s.length)));const blink=(Math.floor(t*2)%2===0)?'|':' ';return s.slice(0,n)+((n>0&&n<s.length)?'<span class="cur">'+blink+'</span>':'');}
+  window.seek=function(t){
+    const p=Math.min(1,t/0.4);
+    band.style.opacity=p; band.style.transform='translateY('+((1-p)*-10)+'px)';
+    l1.innerHTML=tw(L1,t,0.04*D,0.23*D);
+    l2.innerHTML=t>0.25*D?tw(L2,t,0.25*D,0.95*D):'';
+  };
+  window.seek(0);
+</script>
+</body></html>

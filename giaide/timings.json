@@ -1,0 +1,55 @@
+{
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Bác Phong bán nhà được tám tỷ đồng, đem gửi hai ngân hàng có lãi suất khác nhau. Làm sao biết bác gửi mỗi nơi bao nhiêu? Cùng giải nhé!",
+   "dur": 10.344,
+   "start": 0.0,
+   "pad": 0.45
+  },
+  {
+   "id": "andat",
+   "text": "Gọi x là số tiền gửi ngân hàng A, y là số tiền gửi ngân hàng B, đơn vị là tỷ đồng. Vì tổng cộng là tám tỷ, nên x cộng y bằng tám.",
+   "dur": 10.848,
+   "start": 10.794,
+   "pad": 0.45
+  },
+  {
+   "id": "ptlai",
+   "text": "Ngân hàng A lãi sáu phần trăm, ngân hàng B lãi năm phần trăm. Tổng tiền lãi sau một năm là bốn trăm năm mươi triệu, tức là không phẩy bốn lăm tỷ. Vậy ta có: không phẩy không sáu x, cộng không phẩy không năm y, bằng không phẩy bốn lăm.",
+   "dur": 16.536,
+   "start": 22.092,
+   "pad": 0.45
+  },
+  {
+   "id": "the",
+   "text": "Từ phương trình thứ nhất, ta rút y bằng tám trừ x, rồi thế vào phương trình tiền lãi.",
+   "dur": 5.976,
+   "start": 39.078,
+   "pad": 0.45
+  },
+  {
+   "id": "giai",
+   "text": "Khai triển và thu gọn, ta được không phẩy không một x, cộng không phẩy bốn, bằng không phẩy bốn lăm. Suy ra không phẩy không một x bằng không phẩy không năm, nên x bằng năm.",
+   "dur": 11.568,
+   "start": 45.504,
+   "pad": 0.45
+  },
+  {
+   "id": "ketqua",
+   "text": "Vậy ngân hàng A là năm tỷ. Thay lại, y bằng tám trừ năm, bằng ba tỷ cho ngân hàng B.",
+   "dur": 7.728,
+   "start": 57.522,
+   "pad": 0.45
+  },
+  {
+   "id": "thulai",
+   "text": "Thử lại: sáu phần trăm của năm là không phẩy ba; năm phần trăm của ba là không phẩy mười lăm; cộng lại đúng bằng không phẩy bốn lăm tỷ. Chính xác! Theo dõi thầy để xem thêm nhiều bài nữa nhé!",
+   "dur": 13.224,
+   "start": 65.7,
+   "pad": 0.45
+  }
+ ],
+ "total": 79.374,
+ "voice": "vi-VN-NamMinhNeural"
+}

@@ -1,0 +1,9 @@
+[
+  {"id": "hook",   "text": "Bác Phong bán nhà được tám tỷ đồng, đem gửi hai ngân hàng có lãi suất khác nhau. Làm sao biết bác gửi mỗi nơi bao nhiêu? Cùng giải nhé!"},
+  {"id": "andat",  "text": "Gọi x là số tiền gửi ngân hàng A, y là số tiền gửi ngân hàng B, đơn vị là tỷ đồng. Vì tổng cộng là tám tỷ, nên x cộng y bằng tám."},
+  {"id": "ptlai",  "text": "Ngân hàng A lãi sáu phần trăm, ngân hàng B lãi năm phần trăm. Tổng tiền lãi sau một năm là bốn trăm năm mươi triệu, tức là không phẩy bốn lăm tỷ. Vậy ta có: không phẩy không sáu x, cộng không phẩy không năm y, bằng không phẩy bốn lăm."},
+  {"id": "the",    "text": "Từ phương trình thứ nhất, ta rút y bằng tám trừ x, rồi thế vào phương trình tiền lãi."},
+  {"id": "giai",   "text": "Khai triển và thu gọn, ta được không phẩy không một x, cộng không phẩy bốn, bằng không phẩy bốn lăm. Suy ra không phẩy không một x bằng không phẩy không năm, nên x bằng năm."},
+  {"id": "ketqua", "text": "Vậy ngân hàng A là năm tỷ. Thay lại, y bằng tám trừ năm, bằng ba tỷ cho ngân hàng B."},
+  {"id": "thulai", "text": "Thử lại: sáu phần trăm của năm là không phẩy ba; năm phần trăm của ba là không phẩy mười lăm; cộng lại đúng bằng không phẩy bốn lăm tỷ. Chính xác! Theo dõi thầy để xem thêm nhiều bài nữa nhé!"}
+]

@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:G:/Da03/giaide/media/videos/figure/1920p30/partial_movie_files/BarSplit/4282615183_3375107394_2363655075.mp4'
+file 'file:G:/Da03/giaide/media/videos/figure/1920p30/partial_movie_files/BarSplit/1920963097_1043538986_1876740765.mp4'
+file 'file:G:/Da03/giaide/media/videos/figure/1920p30/partial_movie_files/BarSplit/1920963097_2500979725_2908488122.mp4'
+file 'file:G:/Da03/giaide/media/videos/figure/1920p30/partial_movie_files/BarSplit/1920963097_1349091271_2359106369.mp4'
